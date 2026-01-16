@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0b132b;
+    color: white;
+}
+
+.navbar {
+    background-color: #1c2541;
+    padding: 20px;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+}
+
+.content {
+    width: 60%;
+}
+
+.content h1 {
+    font-size: 40px;
+}
+
+.content span {
+    color: #ff4d4d;
+}
+
+.content h3 {
+    color: #5bc0be;
+}
+
+.image img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    border: 4px solid #5bc0be;
+}
